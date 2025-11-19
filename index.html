@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>GWW Flag Football</title>
+        <!-- Bootstrap Stylesheet -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- Custom Stylesheet-->
+        <link href="./style.css" rel="stylesheet">
+    </head>
+    <body>      
+        <div class="container vh-100">
+            <div class="row">
+                <div id="logo_container" class="text-center">
+                    <img src="./src/wildcats.svg" alt="Wildcat's Logo"/>
+                </div>
+                <h1>Wildcats Flag Football</h1>
+                <h2>Dr. G.W. Williams Secondary School's Flag Program.</h2>
+            </div>
+            <div class="row">
+                <a href="./pages/girls.html" class="btn btn-primary" role="button">Girl's Flag Football</a>
+                <a href="./pages/boys.html" class="btn btn-primary" role="button">Boy's Flag Football</a>
+            </div>
+        </div>
+
+        <!-- Bootstrap Javascript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <!-- Custom Script -->
+        <script>
+            const images =[
+                '',
+                '',
+                '',
+                '',
+                ''
+            ];
+
+            function changeBackground() {
+                console.log("Background Set.")
+                const randomIndex = Math.floor(Math.random() * images.length);
+                document.body.style.backgroundImage = `url(${images[randomIndex]})`;
+            }
+            
+            window.onload = function() {
+                changeBackground();
+            }
+        </script>
+    </body>
+</html>
